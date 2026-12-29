@@ -1,0 +1,383 @@
+{
+  "title": "京都大學附屬圖書館藏《宗門證状（近江屋藤兵衛）》忍性寺證書與包紙（嘉永五年，RB00029181） / A certificate of religious affiliation for Ōmiya Tōbei in Kyoto and its wrapper, 1852 (Kyoto University Main Library, RB00029181)",
+  "version": "0.2.0",
+  "catalogue": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00029181",
+  "manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00029181/manifest.json",
+  "creator": "Chu, Chen-Yu",
+  "review": "AI-assisted image collation, no full human collation",
+  "pages": [
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00029181/canvas/p1",
+      "label": "p001 包紙 · Wrapper",
+      "image_sha256": "de9a0418e671c72bf386ccc85156eab5e72373ac4dfe6c3445d148e44f691777",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00029181%2FRB00029181_00001_0.ptif/full/!2000,2000/0/default.jpg",
+      "size": [
+        1594,
+        2000
+      ],
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p001-c01",
+          "location": "左下紅框",
+          "layer": "館籤",
+          "text": "京都町方文書　GB 374　キ 1　F-106　京大附図",
+          "annotated": "京都町方文書　GB 374　キ 1　F-106　京大附図",
+          "in_reading": false,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "第四格手寫，末行在框下。"
+        },
+        {
+          "id": "p001-c02",
+          "location": "左折上方",
+          "layer": "正文",
+          "text": "宗門證状",
+          "annotated": "宗門證状",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "四字由上而下，門字獨占一格。"
+        },
+        {
+          "id": "p001-c03",
+          "location": "左下右行",
+          "layer": "正文",
+          "text": "近江屋",
+          "annotated": "近江屋",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "近末捺平出，屋下無續文。"
+        },
+        {
+          "id": "p001-c04",
+          "location": "左下左行",
+          "layer": "正文",
+          "text": "茂兵衛",
+          "annotated": "〖茂〗〖兵衛〗",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "茂"
+              ],
+              "reason": "首字艸頭以下有回環，兩讀均疑茂，館註作藤。下兩字緊連。"
+            },
+            {
+              "offset": 1,
+              "length": 2,
+              "candidates": [
+                "兵衛"
+              ],
+              "reason": "首字艸頭以下有回環，兩讀均疑茂，館註作藤。下兩字緊連。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "首字艸頭以下有回環，兩讀均疑茂，館註作藤。下兩字緊連。"
+        }
+      ],
+      "layout": "包紙左上大字題名，下方右行屋號及左行人名，緊鄰紅框標籤。核過原尺寸下段姓名與籤號。中右部大幅留白，零星墨點未作文字。"
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00029181/canvas/p2",
+      "label": "p002 宗門證狀 · Certificate",
+      "image_sha256": "403b1ec62b47445ae50c512fb9f2da1f32890151267f76d7104cc86d95a29561",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00029181%2FRB00029181_00002_0.ptif/full/!2000,2000/0/default.jpg",
+      "size": [
+        2000,
+        1399
+      ],
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p002-c01",
+          "location": "最右題",
+          "layer": "正文",
+          "text": "宗門證状",
+          "annotated": "宗門證状",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "與包紙四字相合，證字旁筆較繁。"
+        },
+        {
+          "id": "p002-c02",
+          "location": "右二",
+          "layer": "正文",
+          "text": "一　下立賣橋詰弐町目",
+          "annotated": "一　下立賣橋詰〖弐〗町目",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 7,
+              "length": 1,
+              "candidates": [
+                "弐"
+              ],
+              "reason": "條首一字較高，詰下有斜筆，亦有貳讀。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "條首一字較高，詰下有斜筆，亦有貳讀。"
+        },
+        {
+          "id": "p002-c03",
+          "location": "右三",
+          "layer": "正文",
+          "text": "町中借家",
+          "annotated": "町中借家",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "縮行自詰字左側起，家字下留白。"
+        },
+        {
+          "id": "p002-c04",
+          "location": "右四",
+          "layer": "正文",
+          "text": "近江屋茂兵衛",
+          "annotated": "近江屋〖茂〗〖兵衛〗",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "茂"
+              ],
+              "reason": "近字低起，屋下字形與包紙相近，館錄藤字，保留茂的異讀。"
+            },
+            {
+              "offset": 4,
+              "length": 2,
+              "candidates": [
+                "兵衛"
+              ],
+              "reason": "近字低起，屋下字形與包紙相近，館錄藤字，保留茂的異讀。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "近字低起，屋下字形與包紙相近，館錄藤字，保留茂的異讀。"
+        },
+        {
+          "id": "p002-c05",
+          "location": "右五",
+          "layer": "正文",
+          "text": "右者當寺門徒紛無之候若",
+          "annotated": "右者當寺門徒紛無之候若",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "右字與末字若較濃，門下徒字收於欄中。"
+        },
+        {
+          "id": "p002-c06",
+          "location": "右六",
+          "layer": "正文",
+          "text": "御法度之切支丹邪宗門申",
+          "annotated": "御法度之切支丹邪宗門〖申〗",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "申"
+              ],
+              "reason": "丹下邪字墨重。門下末字有長垂筆，亦擬之。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "丹下邪字墨重。門下末字有長垂筆，亦擬之。"
+        },
+        {
+          "id": "p002-c07",
+          "location": "右七",
+          "layer": "正文",
+          "text": "訴人於有之者□□可申明候",
+          "annotated": "訴人於有之者□□〖可申〗明候",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 6,
+              "length": 1,
+              "candidates": [],
+              "reason": "者下有兩處獨立字形，首形似兩，次形回環，未確定。明字上見細筆，另讀無申。"
+            },
+            {
+              "offset": 7,
+              "length": 1,
+              "candidates": [],
+              "reason": "者下有兩處獨立字形，首形似兩，次形回環，未確定。明字上見細筆，另讀無申。"
+            },
+            {
+              "offset": 8,
+              "length": 2,
+              "candidates": [
+                "可申"
+              ],
+              "reason": "者下有兩處獨立字形，首形似兩，次形回環，未確定。明字上見細筆，另讀無申。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "者下有兩處獨立字形，首形似兩，次形回環，未確定。明字上見細筆，另讀無申。"
+        },
+        {
+          "id": "p002-c08",
+          "location": "右八",
+          "layer": "正文",
+          "text": "為後日宗門證状仍而如件",
+          "annotated": "為後日宗門證状仍而如件",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "為後日三字較小，件下直筆靠近印記方向。"
+        },
+        {
+          "id": "p002-c09",
+          "location": "年記",
+          "layer": "正文",
+          "text": "嘉永五子年五月",
+          "annotated": "嘉永五〖子〗年〖五〗月",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "子"
+              ],
+              "reason": "五與年間有小字，另讀無子。月上兩讀皆作八，放大後比對年號下五字及館定月份暫取五。"
+            },
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "五"
+              ],
+              "reason": "五與年間有小字，另讀無子。月上兩讀皆作八，放大後比對年號下五字及館定月份暫取五。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "五與年間有小字，另讀無子。月上兩讀皆作八，放大後比對年號下五字及館定月份暫取五。"
+        },
+        {
+          "id": "p002-c10",
+          "location": "署銜右行",
+          "layer": "正文",
+          "text": "本願寺御門跡御内",
+          "annotated": "本願寺御門跡御内",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "墨色濃，字徑大，末字內部入形。"
+        },
+        {
+          "id": "p002-c11",
+          "location": "署銜中行",
+          "layer": "正文",
+          "text": "二条川東頭町",
+          "annotated": "二条川東頭町",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "小字左移，二字上短下長，末字長豎。"
+        },
+        {
+          "id": "p002-c12",
+          "location": "署名",
+          "layer": "正文",
+          "text": "忍性寺",
+          "annotated": "忍性寺",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "寺字下緣與印框相接。"
+        },
+        {
+          "id": "p002-c13",
+          "location": "署名下",
+          "layer": "印記",
+          "text": "〔圓形墨印〕",
+          "annotated": "〔圓形墨印〕",
+          "in_reading": false,
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "淡印上緣壓於寺下，印文未釋，字數不明。"
+            }
+          ],
+          "marks": [],
+          "editorial_note": "淡印上緣壓於寺下，印文未釋，字數不明。"
+        },
+        {
+          "id": "p002-c14",
+          "location": "宛名右",
+          "layer": "正文",
+          "text": "年寄",
+          "annotated": "年寄",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "左方獨立二字，寄字末筆細。"
+        },
+        {
+          "id": "p002-c15",
+          "location": "宛名左",
+          "layer": "正文",
+          "text": "町中衆",
+          "annotated": "町中〖衆〗",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "衆"
+              ],
+              "reason": "中字以下有一字，亦有参讀。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "中字以下有一字，亦有参讀。"
+        },
+        {
+          "id": "p002-c16",
+          "location": "右下",
+          "layer": "館籤",
+          "text": "〔淡色方框〕",
+          "annotated": "〔淡色方框〕",
+          "in_reading": false,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "只見淡紅格線，疑為背透館籤，另一讀擬方印，未確定。"
+        }
+      ],
+      "layout": "標題左方先讀條首，地址、借家及姓名三行依次降低，再讀四行文書與年月。大字署銜左下見小行地址、寺名及印。另查左方宛名、右下淡框與全幅紙邊，放大兩處姓名、月分與訴人一行。"
+    }
+  ]
+}

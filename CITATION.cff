@@ -1,0 +1,39 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "京都大學附屬圖書館藏《宗門證状（近江屋藤兵衛）》忍性寺證書與包紙（嘉永五年，RB00029181） / A certificate of religious affiliation for Ōmiya Tōbei in Kyoto and its wrapper, 1852 (Kyoto University Main Library, RB00029181)",
+  "version": "0.2.0",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "message": "請引用版本、影幅和欄號。 Cite version, canvas and column ID.",
+  "keywords": [
+    "宗門證状",
+    "忍性寺",
+    "Religious affiliation",
+    "Kyoto households",
+    "京都町方文書",
+    "京都大學附屬圖書館",
+    "江戶時代",
+    "戶籍史",
+    "寺請制度",
+    "日本社會史",
+    "日文手稿",
+    "數位人文",
+    "Kyoto town documents",
+    "Temple registration",
+    "Tokugawa Japan",
+    "Japanese manuscripts",
+    "Historical demography",
+    "Kyoto University Main Library",
+    "Digital humanities",
+    "TEI P5"
+  ],
+  "license": "CC-BY-4.0",
+  "abstract": "A Kyoto certificate from the temple 忍性寺 sets out a street address, tenancy and personal name in three descending lines. The wrapper repeats the house name and given name on separate lines. This dataset transcribes the wrapper and the certificate, locates the seal and records alternative readings of the personal name and the month.",
+  "url": "https://github.com/poplolioi11/kyoto-machikata-omiya-tobei-1852-rb00029181"
+}
